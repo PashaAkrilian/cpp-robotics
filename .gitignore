@@ -1,0 +1,7 @@
+build*/
+*.log
+.vscode/
+compile_commands.json
+/matriks/main
+/matriks/tests/matrix_test
+/vector_project/main
